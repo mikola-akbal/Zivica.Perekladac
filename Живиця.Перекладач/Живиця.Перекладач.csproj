@@ -36,15 +36,25 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="Форми\Головна_Форма.cs">
+    <Compile Include="Абетка.cs" />
+    <Compile Include="Головна_Форма\Напрямок_Перекладу.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Форми\Головна_Форма.Designer.cs">
+    <Compile Include="Головна_Форма\Положення_Та_Розмір.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Головна_Форма\Перекласти.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Головна_Форма\Головна_Форма.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Головна_Форма\Головна_Форма.Designer.cs">
       <DependentUpon>Головна_Форма.cs</DependentUpon>
     </Compile>
     <Compile Include="Програма\Програма.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
-    <EmbeddedResource Include="Форми\Головна_Форма.resx">
+    <EmbeddedResource Include="Головна_Форма\Головна_Форма.resx">
       <DependentUpon>Головна_Форма.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
