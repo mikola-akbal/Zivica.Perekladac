@@ -173,10 +173,10 @@
 			// 
 			this.TabPage_Про_Застосунок.BackColor = System.Drawing.SystemColors.Control;
 			this.TabPage_Про_Застосунок.Controls.Add(this.TextBox_Про_Застосунок);
-			this.TabPage_Про_Застосунок.Location = new System.Drawing.Point(4, 26);
+			this.TabPage_Про_Застосунок.Location = new System.Drawing.Point(4, 22);
 			this.TabPage_Про_Застосунок.Name = "TabPage_Про_Застосунок";
 			this.TabPage_Про_Застосунок.Padding = new System.Windows.Forms.Padding(3);
-			this.TabPage_Про_Застосунок.Size = new System.Drawing.Size(594, 355);
+			this.TabPage_Про_Застосунок.Size = new System.Drawing.Size(594, 359);
 			this.TabPage_Про_Застосунок.TabIndex = 1;
 			this.TabPage_Про_Застосунок.Text = "Про застосунок";
 			// 
@@ -188,7 +188,7 @@
 			this.TextBox_Про_Застосунок.Name = "TextBox_Про_Застосунок";
 			this.TextBox_Про_Застосунок.ReadOnly = true;
 			this.TextBox_Про_Застосунок.ScrollBars = System.Windows.Forms.ScrollBars.Both;
-			this.TextBox_Про_Застосунок.Size = new System.Drawing.Size(588, 349);
+			this.TextBox_Про_Застосунок.Size = new System.Drawing.Size(588, 353);
 			this.TextBox_Про_Застосунок.TabIndex = 0;
 			// 
 			// Button_Закрити
@@ -212,7 +212,7 @@
 			this.MinimumSize = new System.Drawing.Size(400, 300);
 			this.Name = "Головна_Форма";
 			this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-			this.Text = "Головна_Форма";
+			this.Text = "Перекладач Живиці";
 			this.SplitContainer_Головний.Panel1.ResumeLayout(false);
 			this.SplitContainer_Головний.Panel2.ResumeLayout(false);
 			((System.ComponentModel.ISupportInitialize)(this.SplitContainer_Головний)).EndInit();

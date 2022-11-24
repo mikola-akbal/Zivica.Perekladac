@@ -37,6 +37,9 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Абетка.cs" />
+    <Compile Include="Переклад\Діакритичні_Знаки.cs" />
+    <Compile Include="Переклад\Живицю_В_Кирилицю.cs" />
+    <Compile Include="Переклад\Кирилицю_В_Живицю.cs" />
     <Compile Include="Головна_Форма\Про_Застосунок.cs">
       <SubType>Form</SubType>
     </Compile>
