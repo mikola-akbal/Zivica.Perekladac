@@ -37,6 +37,9 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Абетка.cs" />
+    <Compile Include="Головна_Форма\Про_Застосунок.cs">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Include="Головна_Форма\Напрямок_Перекладу.cs">
       <SubType>Form</SubType>
     </Compile>
