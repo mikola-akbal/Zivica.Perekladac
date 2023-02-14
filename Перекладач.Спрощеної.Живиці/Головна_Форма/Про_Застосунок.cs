@@ -5,7 +5,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace Живиця.Перекладач
+namespace Перекладач_Спрощеної_Живиці
 {
 	public partial class Головна_Форма
 	{
@@ -15,7 +15,7 @@ namespace Живиця.Перекладач
 
 			var Будівельник_Строки = new StringBuilder();
 
-			Будівельник_Строки.Append($"Перекладач Живиці {Версія.Major}.{Версія.Minor}.{Версія.Revision}\r\n");
+			Будівельник_Строки.Append($"Перекладач Спрощеної Живиці {Версія.Major}.{Версія.Revision}\r\n");
 
 			Будівельник_Строки.Append($"\r\n");
 

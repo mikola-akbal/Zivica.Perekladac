@@ -1,4 +1,4 @@
-﻿namespace Живиця.Перекладач
+﻿namespace Перекладач_Спрощеної_Живиці
 {
 	partial class Головна_Форма
 	{
@@ -114,6 +114,7 @@
 			// 
 			// TextBox_Текст_Праворуч
 			// 
+			this.TextBox_Текст_Праворуч.Font = new System.Drawing.Font("Consolas", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
 			this.TextBox_Текст_Праворуч.Location = new System.Drawing.Point(328, 66);
 			this.TextBox_Текст_Праворуч.Multiline = true;
 			this.TextBox_Текст_Праворуч.Name = "TextBox_Текст_Праворуч";
@@ -133,6 +134,7 @@
 			// 
 			// TextBox_Текст_Ліворуч
 			// 
+			this.TextBox_Текст_Ліворуч.Font = new System.Drawing.Font("Consolas", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
 			this.TextBox_Текст_Ліворуч.Location = new System.Drawing.Point(8, 66);
 			this.TextBox_Текст_Ліворуч.Multiline = true;
 			this.TextBox_Текст_Ліворуч.Name = "TextBox_Текст_Ліворуч";
@@ -144,9 +146,10 @@
 			// Label_Абетка_Праворуч
 			// 
 			this.Label_Абетка_Праворуч.AutoSize = true;
+			this.Label_Абетка_Праворуч.Font = new System.Drawing.Font("Consolas", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
 			this.Label_Абетка_Праворуч.Location = new System.Drawing.Point(424, 23);
 			this.Label_Абетка_Праворуч.Name = "Label_Абетка_Праворуч";
-			this.Label_Абетка_Праворуч.Size = new System.Drawing.Size(71, 17);
+			this.Label_Абетка_Праворуч.Size = new System.Drawing.Size(56, 18);
 			this.Label_Абетка_Праворуч.TabIndex = 5;
 			this.Label_Абетка_Праворуч.Text = "Z̈ȋvȋcă";
 			// 
@@ -163,9 +166,10 @@
 			// Label_Абетка_Ліворуч
 			// 
 			this.Label_Абетка_Ліворуч.AutoSize = true;
+			this.Label_Абетка_Ліворуч.Font = new System.Drawing.Font("Consolas", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
 			this.Label_Абетка_Ліворуч.Location = new System.Drawing.Point(96, 23);
 			this.Label_Абетка_Ліворуч.Name = "Label_Абетка_Ліворуч";
-			this.Label_Абетка_Ліворуч.Size = new System.Drawing.Size(80, 17);
+			this.Label_Абетка_Ліворуч.Size = new System.Drawing.Size(72, 18);
 			this.Label_Абетка_Ліворуч.TabIndex = 4;
 			this.Label_Абетка_Ліворуч.Text = "Кирилиця";
 			// 
@@ -173,22 +177,23 @@
 			// 
 			this.TabPage_Про_Застосунок.BackColor = System.Drawing.SystemColors.Control;
 			this.TabPage_Про_Застосунок.Controls.Add(this.TextBox_Про_Застосунок);
-			this.TabPage_Про_Застосунок.Location = new System.Drawing.Point(4, 22);
+			this.TabPage_Про_Застосунок.Location = new System.Drawing.Point(4, 26);
 			this.TabPage_Про_Застосунок.Name = "TabPage_Про_Застосунок";
 			this.TabPage_Про_Застосунок.Padding = new System.Windows.Forms.Padding(3);
-			this.TabPage_Про_Застосунок.Size = new System.Drawing.Size(594, 359);
+			this.TabPage_Про_Застосунок.Size = new System.Drawing.Size(594, 355);
 			this.TabPage_Про_Застосунок.TabIndex = 1;
 			this.TabPage_Про_Застосунок.Text = "Про застосунок";
 			// 
 			// TextBox_Про_Застосунок
 			// 
 			this.TextBox_Про_Застосунок.Dock = System.Windows.Forms.DockStyle.Fill;
+			this.TextBox_Про_Застосунок.Font = new System.Drawing.Font("Consolas", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
 			this.TextBox_Про_Застосунок.Location = new System.Drawing.Point(3, 3);
 			this.TextBox_Про_Застосунок.Multiline = true;
 			this.TextBox_Про_Застосунок.Name = "TextBox_Про_Застосунок";
 			this.TextBox_Про_Застосунок.ReadOnly = true;
 			this.TextBox_Про_Застосунок.ScrollBars = System.Windows.Forms.ScrollBars.Both;
-			this.TextBox_Про_Застосунок.Size = new System.Drawing.Size(588, 353);
+			this.TextBox_Про_Застосунок.Size = new System.Drawing.Size(588, 349);
 			this.TextBox_Про_Застосунок.TabIndex = 0;
 			// 
 			// Button_Закрити
@@ -212,7 +217,7 @@
 			this.MinimumSize = new System.Drawing.Size(400, 300);
 			this.Name = "Головна_Форма";
 			this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-			this.Text = "Перекладач Живиці";
+			this.Text = "Перекладач Спрощеної Живиці";
 			this.SplitContainer_Головний.Panel1.ResumeLayout(false);
 			this.SplitContainer_Головний.Panel2.ResumeLayout(false);
 			((System.ComponentModel.ISupportInitialize)(this.SplitContainer_Головний)).EndInit();

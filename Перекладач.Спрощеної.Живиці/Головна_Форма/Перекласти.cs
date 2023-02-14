@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace Живиця.Перекладач
+namespace Перекладач_Спрощеної_Живиці
 {
 	public partial class Головна_Форма
 	{
