@@ -69,5 +69,25 @@ namespace Живиця_Перекладач.Properties {
                 return ((System.Drawing.Icon)(obj));
             }
         }
+        
+        /// <summary>
+        ///   Поиск локализованного ресурса типа System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Стрілка_Вправо {
+            get {
+                object obj = ResourceManager.GetObject("Стрілка_Вправо", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Поиск локализованного ресурса типа System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Стрілки_Праворуч_Ліворуч {
+            get {
+                object obj = ResourceManager.GetObject("Стрілки_Праворуч_Ліворуч", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
     }
 }

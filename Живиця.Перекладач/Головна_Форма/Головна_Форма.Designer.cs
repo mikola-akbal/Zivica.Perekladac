@@ -124,11 +124,11 @@
 			// 
 			// Button_Перекласти
 			// 
+			this.Button_Перекласти.Image = global::Живиця_Перекладач.Properties.Resources.Стрілка_Вправо;
 			this.Button_Перекласти.Location = new System.Drawing.Point(272, 159);
 			this.Button_Перекласти.Name = "Button_Перекласти";
 			this.Button_Перекласти.Size = new System.Drawing.Size(50, 50);
 			this.Button_Перекласти.TabIndex = 2;
-			this.Button_Перекласти.Text = "->";
 			this.Button_Перекласти.UseVisualStyleBackColor = true;
 			this.Button_Перекласти.Click += new System.EventHandler(this.Button_Перекласти_Click);
 			// 
@@ -155,11 +155,11 @@
 			// 
 			// Button_Поміняти_Напрямок_Перекладу
 			// 
+			this.Button_Поміняти_Напрямок_Перекладу.Image = global::Живиця_Перекладач.Properties.Resources.Стрілки_Праворуч_Ліворуч;
 			this.Button_Поміняти_Напрямок_Перекладу.Location = new System.Drawing.Point(272, 6);
 			this.Button_Поміняти_Напрямок_Перекладу.Name = "Button_Поміняти_Напрямок_Перекладу";
 			this.Button_Поміняти_Напрямок_Перекладу.Size = new System.Drawing.Size(50, 50);
 			this.Button_Поміняти_Напрямок_Перекладу.TabIndex = 3;
-			this.Button_Поміняти_Напрямок_Перекладу.Text = "->\r\n<-";
 			this.Button_Поміняти_Напрямок_Перекладу.UseVisualStyleBackColor = true;
 			this.Button_Поміняти_Напрямок_Перекладу.Click += new System.EventHandler(this.Button_Поміняти_Напрямок_Перекладу_Click);
 			// 
@@ -177,10 +177,10 @@
 			// 
 			this.TabPage_Про_Застосунок.BackColor = System.Drawing.SystemColors.Control;
 			this.TabPage_Про_Застосунок.Controls.Add(this.TextBox_Про_Застосунок);
-			this.TabPage_Про_Застосунок.Location = new System.Drawing.Point(4, 26);
+			this.TabPage_Про_Застосунок.Location = new System.Drawing.Point(4, 22);
 			this.TabPage_Про_Застосунок.Name = "TabPage_Про_Застосунок";
 			this.TabPage_Про_Застосунок.Padding = new System.Windows.Forms.Padding(3);
-			this.TabPage_Про_Застосунок.Size = new System.Drawing.Size(594, 355);
+			this.TabPage_Про_Застосунок.Size = new System.Drawing.Size(594, 359);
 			this.TabPage_Про_Застосунок.TabIndex = 1;
 			this.TabPage_Про_Застосунок.Text = "Про застосунок";
 			// 
@@ -193,7 +193,7 @@
 			this.TextBox_Про_Застосунок.Name = "TextBox_Про_Застосунок";
 			this.TextBox_Про_Застосунок.ReadOnly = true;
 			this.TextBox_Про_Застосунок.ScrollBars = System.Windows.Forms.ScrollBars.Both;
-			this.TextBox_Про_Застосунок.Size = new System.Drawing.Size(588, 349);
+			this.TextBox_Про_Застосунок.Size = new System.Drawing.Size(588, 353);
 			this.TextBox_Про_Застосунок.TabIndex = 0;
 			// 
 			// Button_Закрити
@@ -217,7 +217,7 @@
 			this.MinimumSize = new System.Drawing.Size(400, 300);
 			this.Name = "Головна_Форма";
 			this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-			this.Text = "Перекладач Спрощеної Живиці";
+			this.Text = "Живиця.Перекладач";
 			this.SplitContainer_Головний.Panel1.ResumeLayout(false);
 			this.SplitContainer_Головний.Panel2.ResumeLayout(false);
 			((System.ComponentModel.ISupportInitialize)(this.SplitContainer_Головний)).EndInit();

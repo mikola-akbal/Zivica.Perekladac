@@ -121,4 +121,10 @@
   <data name="Іконка_Застосунку" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\Іконка_Застосунку.ico;System.Drawing.Icon, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
+  <data name="Стрілка_Вправо" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Стрілка_Вправо.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Стрілки_Праворуч_Ліворуч" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Стрілки_Праворуч_Ліворуч.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
 </root>

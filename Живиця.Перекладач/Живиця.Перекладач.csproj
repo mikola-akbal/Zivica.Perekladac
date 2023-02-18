@@ -92,5 +92,11 @@
   <ItemGroup>
     <None Include="Resources\Іконка_Застосунку.ico" />
   </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Стрілка_Вправо.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Стрілки_Праворуч_Ліворуч.png" />
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
