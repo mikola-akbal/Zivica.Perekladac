@@ -5,11 +5,11 @@ using System.Runtime.InteropServices;
 // Общие сведения об этой сборке предоставляются следующим набором
 // набора атрибутов. Измените значения этих атрибутов для изменения сведений,
 // связанных со сборкой.
-[assembly: AssemblyTitle("Перекладач_Спрощеної_Живиці")]
+[assembly: AssemblyTitle("Живиця.Перекладач")]
 [assembly: AssemblyDescription("")]
 [assembly: AssemblyConfiguration("")]
 [assembly: AssemblyCompany("")]
-[assembly: AssemblyProduct("Перекладач_Спрощеної_Живиці")]
+[assembly: AssemblyProduct("Живиця.Перекладач")]
 [assembly: AssemblyCopyright("Copyright © Mikola Akbal̆ 2023")]
 [assembly: AssemblyTrademark("")]
 [assembly: AssemblyCulture("")]
@@ -33,6 +33,6 @@ using System.Runtime.InteropServices;
 // используя "*", как показано ниже:
 // [assembly: AssemblyVersion("1.0.*")]
 
-[assembly: AssemblyVersion("2.0.0.1")]
+[assembly: AssemblyVersion("4.0.0.0")]
 
 //[assembly: AssemblyFileVersion("1.0.0.0")]

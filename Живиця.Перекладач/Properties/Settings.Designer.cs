@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace Перекладач_Спрощеної_Живиці.Properties {
+namespace Живиця_Перекладач.Properties {
     
     
     [global::System.Runtime.CompilerServices.CompilerGeneratedAttribute()]

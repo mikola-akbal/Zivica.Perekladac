@@ -8,7 +8,7 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
-namespace Перекладач_Спрощеної_Живиці
+namespace Живиця_Перекладач
 {
 	public partial class Головна_Форма : Form
 	{
@@ -26,7 +26,7 @@ namespace Перекладач_Спрощеної_Живиці
 
 			var Версія = typeof(Програма).Assembly.GetName().Version;
 
-			Text = $"Перекладач Спрощеної Живиці {Версія.Major}.{Версія.Revision}\r\n";
+			Text = $"Живиця.Перекладач {Версія.Major}.{Версія.Revision}\r\n";
 
 
 
