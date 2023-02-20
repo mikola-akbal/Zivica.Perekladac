@@ -98,5 +98,10 @@
   <ItemGroup>
     <None Include="Resources\Стрілки_Праворуч_Ліворуч.png" />
   </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Заповіт.Шевченка.txt">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
