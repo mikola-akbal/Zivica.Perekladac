@@ -169,7 +169,7 @@
 			// 
 			// Button_Перекласти
 			// 
-			this.Button_Перекласти.Image = global::Живиця_Перекладач.Properties.Resources.Перекласти;
+			this.Button_Перекласти.Image = ((System.Drawing.Image)(resources.GetObject("Button_Перекласти.Image")));
 			this.Button_Перекласти.Location = new System.Drawing.Point(272, 159);
 			this.Button_Перекласти.Name = "Button_Перекласти";
 			this.Button_Перекласти.Size = new System.Drawing.Size(50, 50);
@@ -259,7 +259,7 @@
 			this.Controls.Add(this.SplitContainer_Головний);
 			this.Font = new System.Drawing.Font("Courier New", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
 			this.Margin = new System.Windows.Forms.Padding(4);
-			this.MinimumSize = new System.Drawing.Size(400, 300);
+			this.MinimumSize = new System.Drawing.Size(400, 322);
 			this.Name = "Головна_Форма";
 			this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
 			this.Text = "Живиця.Перекладач";

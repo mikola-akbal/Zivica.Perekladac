@@ -118,10 +118,45 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="Button_Перекласти.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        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
+        QmCC
+</value>
+  </data>
   <data name="Button_Поміняти_Напрямок_Перекладу.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
         iVBORw0KGgoAAAANSUhEUgAAACoAAAAqCAYAAADFw8lbAAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAO
-        wAAADsABataJCQAAA+dJREFUWEflmNtrE0EUxs+ZzcYkzcXaVttSRRGrLfUKCt4vqFVsBQWFKoigCL4I
+        vwAADr8BOAVTJAAAA+dJREFUWEflmNtrE0EUxs+ZzcYkzcXaVttSRRGrLfUKCt4vqFVsBQWFKoigCL4I
         ivhQUStVVATFJxFFBP+ACoIggog+CCL44pOCiFYpeKnitc1l/M5stm7aaH1JdsEPfjPJTjb75czZM5Ml
         H6VAKN8HVBZx/pUrK98HSk4EmRagvYR+lnkvZtWIH+CbHCNLw9I/pyhr9F/BLjmc16jRlZNLjUTTzcm7
         ND+saUtUU5jE8JXwnVp3THJ3hOQL/NAOrlaaT6fSvDee4UolZh9RhBud4T+nwjhQWQbkOnEwHfSrrTFN
