@@ -28,9 +28,14 @@
 		/// </summary>
 		private void InitializeComponent()
 		{
+			System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Головна_Форма));
 			this.SplitContainer_Головний = new System.Windows.Forms.SplitContainer();
 			this.TabControl_Основний = new System.Windows.Forms.TabControl();
 			this.TabPage_Текст = new System.Windows.Forms.TabPage();
+			this.Button_Зберегти = new System.Windows.Forms.Button();
+			this.Button_Вставити = new System.Windows.Forms.Button();
+			this.Button_Відкрити = new System.Windows.Forms.Button();
+			this.Button_Копіювати = new System.Windows.Forms.Button();
 			this.CheckBox_Перекладати_Автоматично = new System.Windows.Forms.CheckBox();
 			this.TextBox_Текст_Праворуч = new System.Windows.Forms.TextBox();
 			this.Button_Перекласти = new System.Windows.Forms.Button();
@@ -85,6 +90,10 @@
 			// TabPage_Текст
 			// 
 			this.TabPage_Текст.BackColor = System.Drawing.SystemColors.Control;
+			this.TabPage_Текст.Controls.Add(this.Button_Зберегти);
+			this.TabPage_Текст.Controls.Add(this.Button_Вставити);
+			this.TabPage_Текст.Controls.Add(this.Button_Відкрити);
+			this.TabPage_Текст.Controls.Add(this.Button_Копіювати);
 			this.TabPage_Текст.Controls.Add(this.CheckBox_Перекладати_Автоматично);
 			this.TabPage_Текст.Controls.Add(this.TextBox_Текст_Праворуч);
 			this.TabPage_Текст.Controls.Add(this.Button_Перекласти);
@@ -99,6 +108,42 @@
 			this.TabPage_Текст.TabIndex = 0;
 			this.TabPage_Текст.Text = "Текст";
 			this.TabPage_Текст.SizeChanged += new System.EventHandler(this.TabPage_Текст_SizeChanged);
+			// 
+			// Button_Зберегти
+			// 
+			this.Button_Зберегти.Image = global::Живиця_Перекладач.Properties.Resources.Зберегти;
+			this.Button_Зберегти.Location = new System.Drawing.Point(562, 62);
+			this.Button_Зберегти.Name = "Button_Зберегти";
+			this.Button_Зберегти.Size = new System.Drawing.Size(24, 24);
+			this.Button_Зберегти.TabIndex = 18;
+			this.Button_Зберегти.UseVisualStyleBackColor = true;
+			// 
+			// Button_Вставити
+			// 
+			this.Button_Вставити.Image = global::Живиця_Перекладач.Properties.Resources.Вставити;
+			this.Button_Вставити.Location = new System.Drawing.Point(8, 62);
+			this.Button_Вставити.Name = "Button_Вставити";
+			this.Button_Вставити.Size = new System.Drawing.Size(24, 24);
+			this.Button_Вставити.TabIndex = 17;
+			this.Button_Вставити.UseVisualStyleBackColor = true;
+			// 
+			// Button_Відкрити
+			// 
+			this.Button_Відкрити.Image = global::Живиця_Перекладач.Properties.Resources.Відкрити;
+			this.Button_Відкрити.Location = new System.Drawing.Point(52, 62);
+			this.Button_Відкрити.Name = "Button_Відкрити";
+			this.Button_Відкрити.Size = new System.Drawing.Size(24, 24);
+			this.Button_Відкрити.TabIndex = 16;
+			this.Button_Відкрити.UseVisualStyleBackColor = true;
+			// 
+			// Button_Копіювати
+			// 
+			this.Button_Копіювати.Image = global::Живиця_Перекладач.Properties.Resources.Копіювати;
+			this.Button_Копіювати.Location = new System.Drawing.Point(519, 62);
+			this.Button_Копіювати.Name = "Button_Копіювати";
+			this.Button_Копіювати.Size = new System.Drawing.Size(24, 24);
+			this.Button_Копіювати.TabIndex = 15;
+			this.Button_Копіювати.UseVisualStyleBackColor = true;
 			// 
 			// CheckBox_Перекладати_Автоматично
 			// 
@@ -115,16 +160,16 @@
 			// TextBox_Текст_Праворуч
 			// 
 			this.TextBox_Текст_Праворуч.Font = new System.Drawing.Font("Consolas", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-			this.TextBox_Текст_Праворуч.Location = new System.Drawing.Point(328, 66);
+			this.TextBox_Текст_Праворуч.Location = new System.Drawing.Point(328, 92);
 			this.TextBox_Текст_Праворуч.Multiline = true;
 			this.TextBox_Текст_Праворуч.Name = "TextBox_Текст_Праворуч";
 			this.TextBox_Текст_Праворуч.ScrollBars = System.Windows.Forms.ScrollBars.Both;
-			this.TextBox_Текст_Праворуч.Size = new System.Drawing.Size(258, 256);
+			this.TextBox_Текст_Праворуч.Size = new System.Drawing.Size(258, 230);
 			this.TextBox_Текст_Праворуч.TabIndex = 1;
 			// 
 			// Button_Перекласти
 			// 
-			this.Button_Перекласти.Image = global::Живиця_Перекладач.Properties.Resources.Стрілка_Вправо;
+			this.Button_Перекласти.Image = global::Живиця_Перекладач.Properties.Resources.Перекласти;
 			this.Button_Перекласти.Location = new System.Drawing.Point(272, 159);
 			this.Button_Перекласти.Name = "Button_Перекласти";
 			this.Button_Перекласти.Size = new System.Drawing.Size(50, 50);
@@ -135,27 +180,27 @@
 			// TextBox_Текст_Ліворуч
 			// 
 			this.TextBox_Текст_Ліворуч.Font = new System.Drawing.Font("Consolas", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-			this.TextBox_Текст_Ліворуч.Location = new System.Drawing.Point(8, 66);
+			this.TextBox_Текст_Ліворуч.Location = new System.Drawing.Point(8, 92);
 			this.TextBox_Текст_Ліворуч.Multiline = true;
 			this.TextBox_Текст_Ліворуч.Name = "TextBox_Текст_Ліворуч";
 			this.TextBox_Текст_Ліворуч.ScrollBars = System.Windows.Forms.ScrollBars.Both;
-			this.TextBox_Текст_Ліворуч.Size = new System.Drawing.Size(258, 256);
+			this.TextBox_Текст_Ліворуч.Size = new System.Drawing.Size(258, 230);
 			this.TextBox_Текст_Ліворуч.TabIndex = 0;
 			this.TextBox_Текст_Ліворуч.TextChanged += new System.EventHandler(this.TextBox_Текст_Ліворуч_TextChanged);
 			// 
 			// Label_Абетка_Праворуч
 			// 
 			this.Label_Абетка_Праворуч.AutoSize = true;
-			this.Label_Абетка_Праворуч.Font = new System.Drawing.Font("Consolas", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+			this.Label_Абетка_Праворуч.Font = new System.Drawing.Font("Consolas", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
 			this.Label_Абетка_Праворуч.Location = new System.Drawing.Point(424, 23);
 			this.Label_Абетка_Праворуч.Name = "Label_Абетка_Праворуч";
-			this.Label_Абетка_Праворуч.Size = new System.Drawing.Size(56, 18);
+			this.Label_Абетка_Праворуч.Size = new System.Drawing.Size(82, 24);
 			this.Label_Абетка_Праворуч.TabIndex = 5;
 			this.Label_Абетка_Праворуч.Text = "Z̈ȋvȋcă";
 			// 
 			// Button_Поміняти_Напрямок_Перекладу
 			// 
-			this.Button_Поміняти_Напрямок_Перекладу.Image = global::Живиця_Перекладач.Properties.Resources.Стрілки_Праворуч_Ліворуч;
+			this.Button_Поміняти_Напрямок_Перекладу.Image = ((System.Drawing.Image)(resources.GetObject("Button_Поміняти_Напрямок_Перекладу.Image")));
 			this.Button_Поміняти_Напрямок_Перекладу.Location = new System.Drawing.Point(272, 6);
 			this.Button_Поміняти_Напрямок_Перекладу.Name = "Button_Поміняти_Напрямок_Перекладу";
 			this.Button_Поміняти_Напрямок_Перекладу.Size = new System.Drawing.Size(50, 50);
@@ -166,10 +211,10 @@
 			// Label_Абетка_Ліворуч
 			// 
 			this.Label_Абетка_Ліворуч.AutoSize = true;
-			this.Label_Абетка_Ліворуч.Font = new System.Drawing.Font("Consolas", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+			this.Label_Абетка_Ліворуч.Font = new System.Drawing.Font("Consolas", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
 			this.Label_Абетка_Ліворуч.Location = new System.Drawing.Point(96, 23);
 			this.Label_Абетка_Ліворуч.Name = "Label_Абетка_Ліворуч";
-			this.Label_Абетка_Ліворуч.Size = new System.Drawing.Size(72, 18);
+			this.Label_Абетка_Ліворуч.Size = new System.Drawing.Size(106, 24);
 			this.Label_Абетка_Ліворуч.TabIndex = 4;
 			this.Label_Абетка_Ліворуч.Text = "Кирилиця";
 			// 
@@ -246,6 +291,10 @@
 		private System.Windows.Forms.TextBox TextBox_Текст_Праворуч;
 		private System.Windows.Forms.CheckBox CheckBox_Перекладати_Автоматично;
 		private System.Windows.Forms.TextBox TextBox_Про_Застосунок;
+		private System.Windows.Forms.Button Button_Копіювати;
+		private System.Windows.Forms.Button Button_Відкрити;
+		private System.Windows.Forms.Button Button_Вставити;
+		private System.Windows.Forms.Button Button_Зберегти;
 	}
 }
 

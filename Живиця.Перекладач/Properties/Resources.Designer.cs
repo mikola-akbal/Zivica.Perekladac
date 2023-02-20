@@ -61,6 +61,26 @@ namespace Живиця_Перекладач.Properties {
         }
         
         /// <summary>
+        ///   Поиск локализованного ресурса типа System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Відкрити {
+            get {
+                object obj = ResourceManager.GetObject("Відкрити", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Поиск локализованного ресурса типа System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Вставити {
+            get {
+                object obj = ResourceManager.GetObject("Вставити", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
         ///   Ищет локализованную строку, похожую на &quot;Заповіт&quot; Шевченка
         ///
         ///Як умру, то поховайте
@@ -97,6 +117,16 @@ namespace Живиця_Перекладач.Properties {
         }
         
         /// <summary>
+        ///   Поиск локализованного ресурса типа System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Зберегти {
+            get {
+                object obj = ResourceManager.GetObject("Зберегти", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
         ///   Поиск локализованного ресурса типа System.Drawing.Icon, аналогичного (Значок).
         /// </summary>
         internal static System.Drawing.Icon Іконка_Застосунку {
@@ -109,9 +139,9 @@ namespace Живиця_Перекладач.Properties {
         /// <summary>
         ///   Поиск локализованного ресурса типа System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap Стрілка_Вправо {
+        internal static System.Drawing.Bitmap Копіювати {
             get {
-                object obj = ResourceManager.GetObject("Стрілка_Вправо", resourceCulture);
+                object obj = ResourceManager.GetObject("Копіювати", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -119,9 +149,19 @@ namespace Живиця_Перекладач.Properties {
         /// <summary>
         ///   Поиск локализованного ресурса типа System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap Стрілки_Праворуч_Ліворуч {
+        internal static System.Drawing.Bitmap Перекласти {
             get {
-                object obj = ResourceManager.GetObject("Стрілки_Праворуч_Ліворуч", resourceCulture);
+                object obj = ResourceManager.GetObject("Перекласти", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Поиск локализованного ресурса типа System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Поміняти {
+            get {
+                object obj = ResourceManager.GetObject("Поміняти", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }

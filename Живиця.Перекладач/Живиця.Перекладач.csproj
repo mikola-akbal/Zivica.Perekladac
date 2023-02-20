@@ -93,15 +93,27 @@
     <None Include="Resources\Іконка_Застосунку.ico" />
   </ItemGroup>
   <ItemGroup>
-    <None Include="Resources\Стрілка_Вправо.png" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\Стрілки_Праворуч_Ліворуч.png" />
-  </ItemGroup>
-  <ItemGroup>
     <None Include="Resources\Заповіт.Шевченка.txt">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </None>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Копіювати.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Зберегти.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Вставити.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Відкрити.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Поміняти.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Перекласти.png" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

@@ -117,4 +117,28 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="Button_Поміняти_Напрямок_Перекладу.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAACoAAAAqCAYAAADFw8lbAAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAO
+        wAAADsABataJCQAAA+dJREFUWEflmNtrE0EUxs+ZzcYkzcXaVttSRRGrLfUKCt4vqFVsBQWFKoigCL4I
+        ivhQUStVVATFJxFFBP+ACoIggog+CCL44pOCiFYpeKnitc1l/M5stm7aaH1JdsEPfjPJTjb75czZM5Ml
+        H6VAKN8HVBZx/pUrK98HSk4EmRagvYR+lnkvZtWIH+CbHCNLw9I/pyhr9F/BLjmc16jRlZNLjUTTzcm7
+        ND+saUtUU5jE8JXwnVp3THJ3hOQL/NAOrlaaT6fSvDee4UolZh9RhBud4T+nwjhQWQbkOnEwHfSrrTFN
+        Z1M56kwM8gxbzH4BW4CrfCqEWF70INjfyOb34GMZ6Ae4Fg3QsaQe4iSi2xrRzCYVzhh/jkxKrDBJ7T3B
+        R/hUKqt2x7OUNDfafaRCnZgUrTcHi5zkC0dBd1KrzuQgN5tUeEqrI2b61/lqVIx53x8BMErdqUE1G1WB
+        qJdn2rYYXROkqadTqZzal8hwgyUmX+AemismJU2jaO+iEHzA617wtiwwveYo/+SdFV6TWUuqgLMQ9GDq
+        xZvIra9GFUAGYiVGrhNGpCagf0PtEVOeVFcqrRaNEYPCfuBqaKXyq+BvorhJuYw6mEzzRDPVfbC12BmG
+        Ly6MpMhd4sqBG6EeNS+seU9FmiNmqm9SvVXlDKGqh1BNfZS5uFVjidk+lcCyGTImj8nxvIqu837IiRTT
+        drQPQbt5Lyoy1UFToPaiwyXR8+bs/yc3AoEVzBWUikCa/Z0/KubuvEWBMmvqWbhLi6mrAPVOXZNjUACM
+        si0mnKJrpSSKTyg2X3N8iRTmV6rusBtlX816S0UH+EyJNk0z9A/TE10wI7KpcD5bDkYsAt6l6xzipanm
+        hKZmnaYpzzQxNrEcbsqPl1tDsyfO0dZORHuP7HpNkx5kqUlnEc0cjT8v0XwNNoI2IMteqZHrbAZzQIHW
+        gU9U0appWn8aBjU1ekh2YEO7GCwHy0pPbIWmyAIEyPoOX1OMQ+gQUkFTdZfkY6bAoN9YE2Q2NxBcy457
+        kGuOa2pBPk7LFj/BL0J1YnStRFN0mexJmuuvjx7RJoy7FBv/G95z//U7QrhfTER/6wDQVLVf03REtthJ
+        fsD4s0fUghs/Kre+U6vYXoi2j2Io7lNfZmA4Z+762ovy4U9Fk74cDJNTR6PLxqK9RValpoYbOdTRDE1+
+        jF9mD5CqlvIVCDn11FEnMJWAm/VPiq2UX9ZtRojGAO/qUWqKyfIsWdyK5h0lNmlKbBOjz2iV2aSIfF3r
+        HbF5dO2kgoo3oL0NYJRvmGOBMFkoY5ZnaURZyYMB9xFL4IyKhu1e/H0wMJrEnCS1TyaJfgE76WRuwCyF
+        gAAAAABJRU5ErkJggg==
+</value>
+  </data>
 </root>
