@@ -54,14 +54,14 @@ namespace Живиця_Перекладач
 
 		private const string Текст_Кирилиця = "Кирилиця";
 
-		private static readonly Color Колір_Кирилиця = Color.FromArgb(red: 0, green: 127, blue: 14);
+		private static readonly Color Колір_Кирилиця = Color.FromArgb(red: 0, green: 127, blue: 14); // Зелений з палітри Paint.NET
 
 
 
 
 		private const string Текст_Живиця = "Z̈ȋvȋcă";
 
-		private static readonly Color Колір_Живиця = Color.FromArgb(red: 0, green: 38, blue: 255);
+		private static readonly Color Колір_Живиця = Color.FromArgb(red: 0, green: 38, blue: 255); // Блакитний з палітри Paint.NET
 
 
 
