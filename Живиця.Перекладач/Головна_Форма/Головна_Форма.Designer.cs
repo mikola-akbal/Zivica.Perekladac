@@ -112,36 +112,36 @@
 			// Button_Зберегти
 			// 
 			this.Button_Зберегти.Image = global::Живиця_Перекладач.Properties.Resources.Зберегти;
-			this.Button_Зберегти.Location = new System.Drawing.Point(562, 62);
+			this.Button_Зберегти.Location = new System.Drawing.Point(550, 62);
 			this.Button_Зберегти.Name = "Button_Зберегти";
-			this.Button_Зберегти.Size = new System.Drawing.Size(24, 24);
+			this.Button_Зберегти.Size = new System.Drawing.Size(36, 36);
 			this.Button_Зберегти.TabIndex = 18;
 			this.Button_Зберегти.UseVisualStyleBackColor = true;
 			// 
 			// Button_Вставити
 			// 
 			this.Button_Вставити.Image = global::Живиця_Перекладач.Properties.Resources.Вставити;
-			this.Button_Вставити.Location = new System.Drawing.Point(8, 62);
+			this.Button_Вставити.Location = new System.Drawing.Point(8, 64);
 			this.Button_Вставити.Name = "Button_Вставити";
-			this.Button_Вставити.Size = new System.Drawing.Size(24, 24);
+			this.Button_Вставити.Size = new System.Drawing.Size(36, 36);
 			this.Button_Вставити.TabIndex = 17;
 			this.Button_Вставити.UseVisualStyleBackColor = true;
 			// 
 			// Button_Відкрити
 			// 
 			this.Button_Відкрити.Image = global::Живиця_Перекладач.Properties.Resources.Відкрити;
-			this.Button_Відкрити.Location = new System.Drawing.Point(52, 62);
+			this.Button_Відкрити.Location = new System.Drawing.Point(59, 64);
 			this.Button_Відкрити.Name = "Button_Відкрити";
-			this.Button_Відкрити.Size = new System.Drawing.Size(24, 24);
+			this.Button_Відкрити.Size = new System.Drawing.Size(36, 36);
 			this.Button_Відкрити.TabIndex = 16;
 			this.Button_Відкрити.UseVisualStyleBackColor = true;
 			// 
 			// Button_Копіювати
 			// 
 			this.Button_Копіювати.Image = global::Живиця_Перекладач.Properties.Resources.Копіювати;
-			this.Button_Копіювати.Location = new System.Drawing.Point(519, 62);
+			this.Button_Копіювати.Location = new System.Drawing.Point(498, 62);
 			this.Button_Копіювати.Name = "Button_Копіювати";
-			this.Button_Копіювати.Size = new System.Drawing.Size(24, 24);
+			this.Button_Копіювати.Size = new System.Drawing.Size(36, 36);
 			this.Button_Копіювати.TabIndex = 15;
 			this.Button_Копіювати.UseVisualStyleBackColor = true;
 			// 
@@ -160,11 +160,11 @@
 			// TextBox_Текст_Праворуч
 			// 
 			this.TextBox_Текст_Праворуч.Font = new System.Drawing.Font("Consolas", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-			this.TextBox_Текст_Праворуч.Location = new System.Drawing.Point(328, 92);
+			this.TextBox_Текст_Праворуч.Location = new System.Drawing.Point(328, 106);
 			this.TextBox_Текст_Праворуч.Multiline = true;
 			this.TextBox_Текст_Праворуч.Name = "TextBox_Текст_Праворуч";
 			this.TextBox_Текст_Праворуч.ScrollBars = System.Windows.Forms.ScrollBars.Both;
-			this.TextBox_Текст_Праворуч.Size = new System.Drawing.Size(258, 230);
+			this.TextBox_Текст_Праворуч.Size = new System.Drawing.Size(258, 216);
 			this.TextBox_Текст_Праворуч.TabIndex = 1;
 			// 
 			// Button_Перекласти
@@ -180,11 +180,11 @@
 			// TextBox_Текст_Ліворуч
 			// 
 			this.TextBox_Текст_Ліворуч.Font = new System.Drawing.Font("Consolas", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-			this.TextBox_Текст_Ліворуч.Location = new System.Drawing.Point(8, 92);
+			this.TextBox_Текст_Ліворуч.Location = new System.Drawing.Point(8, 106);
 			this.TextBox_Текст_Ліворуч.Multiline = true;
 			this.TextBox_Текст_Ліворуч.Name = "TextBox_Текст_Ліворуч";
 			this.TextBox_Текст_Ліворуч.ScrollBars = System.Windows.Forms.ScrollBars.Both;
-			this.TextBox_Текст_Ліворуч.Size = new System.Drawing.Size(258, 230);
+			this.TextBox_Текст_Ліворуч.Size = new System.Drawing.Size(258, 216);
 			this.TextBox_Текст_Ліворуч.TabIndex = 0;
 			this.TextBox_Текст_Ліворуч.TextChanged += new System.EventHandler(this.TextBox_Текст_Ліворуч_TextChanged);
 			// 
