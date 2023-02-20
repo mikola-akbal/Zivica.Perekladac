@@ -121,7 +121,7 @@
   <data name="Button_Перекласти.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
         iVBORw0KGgoAAAANSUhEUgAAACoAAAAqCAYAAADFw8lbAAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAO
-        wwAADsMBx2+oZAAABq1JREFUWEftVmlMVFcUnjZt0iW1sXGrC4LDKDAIyiKMLAM6A8zCMAvMsAiCWCuL
+        wgAADsIBFShKgAAABq1JREFUWEftVmlMVFcUnjZt0iW1sXGrC4LDKDAIyiKMLAM6A8zCMAvMsAiCWCuL
         eyhBrIrBCmqjraCgLKKyDSCLomLBjbaAVTExto1tjPWJTZpY5YepIrzTc2bei9PW1v5poMmc5OTd/X7n
         O8t9ArvYxS52sYtd/kt5lfuOTRE5OYj9JZIOjTGxX6bUFk8SCMZxU2NHhNMmvCUWi28Fr62C7LMjkPzZ
         paHQyLg7IZ6uYm7J2BDhjCm+8xYufpx/cQRMTQCxzQDq/XdAok4edBgnCOCWjb44vve6/zyp+snGLoCP
@@ -156,7 +156,7 @@
   <data name="Button_Поміняти_Напрямок_Перекладу.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
         iVBORw0KGgoAAAANSUhEUgAAACoAAAAqCAYAAADFw8lbAAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAO
-        vwAADr8BOAVTJAAAA+dJREFUWEflmNtrE0EUxs+ZzcYkzcXaVttSRRGrLfUKCt4vqFVsBQWFKoigCL4I
+        vgAADr4B6kKxwAAAA+dJREFUWEflmNtrE0EUxs+ZzcYkzcXaVttSRRGrLfUKCt4vqFVsBQWFKoigCL4I
         ivhQUStVVATFJxFFBP+ACoIggog+CCL44pOCiFYpeKnitc1l/M5stm7aaH1JdsEPfjPJTjb75czZM5Ml
         H6VAKN8HVBZx/pUrK98HSk4EmRagvYR+lnkvZtWIH+CbHCNLw9I/pyhr9F/BLjmc16jRlZNLjUTTzcm7
         ND+saUtUU5jE8JXwnVp3THJ3hOQL/NAOrlaaT6fSvDee4UolZh9RhBud4T+nwjhQWQbkOnEwHfSrrTFN
@@ -176,4 +176,10 @@
         gAAAAABJRU5ErkJggg==
 </value>
   </data>
+  <metadata name="OpenFileDialog_Відкрити.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 17</value>
+  </metadata>
+  <metadata name="SaveFileDialog_Зберегти.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>207, 17</value>
+  </metadata>
 </root>

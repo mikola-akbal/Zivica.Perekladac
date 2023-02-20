@@ -46,6 +46,8 @@
 			this.TabPage_Про_Застосунок = new System.Windows.Forms.TabPage();
 			this.TextBox_Про_Застосунок = new System.Windows.Forms.TextBox();
 			this.Button_Закрити = new System.Windows.Forms.Button();
+			this.OpenFileDialog_Відкрити = new System.Windows.Forms.OpenFileDialog();
+			this.SaveFileDialog_Зберегти = new System.Windows.Forms.SaveFileDialog();
 			((System.ComponentModel.ISupportInitialize)(this.SplitContainer_Головний)).BeginInit();
 			this.SplitContainer_Головний.Panel1.SuspendLayout();
 			this.SplitContainer_Головний.Panel2.SuspendLayout();
@@ -117,6 +119,7 @@
 			this.Button_Зберегти.Size = new System.Drawing.Size(36, 36);
 			this.Button_Зберегти.TabIndex = 18;
 			this.Button_Зберегти.UseVisualStyleBackColor = true;
+			this.Button_Зберегти.Click += new System.EventHandler(this.Button_Зберегти_Click);
 			// 
 			// Button_Вставити
 			// 
@@ -126,6 +129,7 @@
 			this.Button_Вставити.Size = new System.Drawing.Size(36, 36);
 			this.Button_Вставити.TabIndex = 17;
 			this.Button_Вставити.UseVisualStyleBackColor = true;
+			this.Button_Вставити.Click += new System.EventHandler(this.Button_Вставити_Click);
 			// 
 			// Button_Відкрити
 			// 
@@ -135,6 +139,7 @@
 			this.Button_Відкрити.Size = new System.Drawing.Size(36, 36);
 			this.Button_Відкрити.TabIndex = 16;
 			this.Button_Відкрити.UseVisualStyleBackColor = true;
+			this.Button_Відкрити.Click += new System.EventHandler(this.Button_Відкрити_Click);
 			// 
 			// Button_Копіювати
 			// 
@@ -144,6 +149,7 @@
 			this.Button_Копіювати.Size = new System.Drawing.Size(36, 36);
 			this.Button_Копіювати.TabIndex = 15;
 			this.Button_Копіювати.UseVisualStyleBackColor = true;
+			this.Button_Копіювати.Click += new System.EventHandler(this.Button_Копіювати_Click);
 			// 
 			// CheckBox_Перекладати_Автоматично
 			// 
@@ -251,6 +257,16 @@
 			this.Button_Закрити.UseVisualStyleBackColor = true;
 			this.Button_Закрити.Click += new System.EventHandler(this.Button_Закрити_Click);
 			// 
+			// OpenFileDialog_Відкрити
+			// 
+			this.OpenFileDialog_Відкрити.Filter = "Текстові файли (*.txt)|*.txt|Всі файли (*.*)|*.*";
+			this.OpenFileDialog_Відкрити.Title = "Відкрити текстовий файл";
+			// 
+			// SaveFileDialog_Зберегти
+			// 
+			this.SaveFileDialog_Зберегти.Filter = "Текстові файли (*.txt)|*.txt|Всі файли (*.*)|*.*";
+			this.SaveFileDialog_Зберегти.Title = "Зберегти як текстовий файл";
+			// 
 			// Головна_Форма
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 17F);
@@ -295,6 +311,8 @@
 		private System.Windows.Forms.Button Button_Відкрити;
 		private System.Windows.Forms.Button Button_Вставити;
 		private System.Windows.Forms.Button Button_Зберегти;
+		private System.Windows.Forms.OpenFileDialog OpenFileDialog_Відкрити;
+		private System.Windows.Forms.SaveFileDialog SaveFileDialog_Зберегти;
 	}
 }
 
