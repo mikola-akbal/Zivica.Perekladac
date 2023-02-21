@@ -33,6 +33,6 @@ using System.Runtime.InteropServices;
 // используя "*", как показано ниже:
 // [assembly: AssemblyVersion("1.0.*")]
 
-[assembly: AssemblyVersion("4.0.0.2")]
+[assembly: AssemblyVersion("4.0.0.4")]
 
 //[assembly: AssemblyFileVersion("1.0.0.0")]
