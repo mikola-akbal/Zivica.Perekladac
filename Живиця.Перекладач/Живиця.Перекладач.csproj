@@ -115,5 +115,8 @@
   <ItemGroup>
     <None Include="Resources\Перекласти.png" />
   </ItemGroup>
+  <ItemGroup>
+    <None Include="Sign Tool.txt" />
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
