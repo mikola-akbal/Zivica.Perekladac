@@ -1,13 +1,15 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Drawing;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+﻿using System.Drawing;
 
-namespace Живиця_Перекладач
+
+
+
+namespace
+Живиця_Перекладач
 {
-	public partial class Головна_Форма
+	public
+	partial
+	class
+	Головна_Форма
 	{
 		const int Відступ = 8;
 

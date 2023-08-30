@@ -1,21 +1,25 @@
-﻿using System;
-using System.Drawing;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+﻿using System.Text;
 
-namespace Живиця_Перекладач
+
+
+
+namespace
+Живиця_Перекладач
 {
-	public partial class Головна_Форма
+	public
+	partial
+	class
+	Головна_Форма
 	{
-		private void Відобразити_Текст_Про_Застосунок()
+		private
+		void
+		Відобразити_Текст_Про_Застосунок()
 		{
 			var Версія = typeof(Програма).Assembly.GetName().Version;
 
 			var Будівельник_Строки = new StringBuilder();
 
-			Будівельник_Строки.Append($"Живиця.Перекладач {Версія.Major}.{Версія.Revision}\r\n");
+			Будівельник_Строки.Append($"Живиця.Перекладач {Версія.Major}.{Версія.Minor}\r\n");
 
 			Будівельник_Строки.Append($"\r\n");
 

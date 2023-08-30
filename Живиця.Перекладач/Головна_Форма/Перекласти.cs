@@ -1,14 +1,19 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 
-namespace Живиця_Перекладач
+
+
+
+namespace
+Живиця_Перекладач
 {
-	public partial class Головна_Форма
+	public
+	partial
+	class
+	Головна_Форма
 	{
-		private void Перекласти()
+		private
+		void
+		Перекласти()
 		{
 			string Текст = TextBox_Текст_Ліворуч.Text;
 

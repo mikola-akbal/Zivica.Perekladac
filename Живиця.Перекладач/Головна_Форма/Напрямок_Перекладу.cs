@@ -1,23 +1,31 @@
 ﻿using System;
 using System.Drawing;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 
-namespace Живиця_Перекладач
+
+
+
+namespace
+Живиця_Перекладач
 {
-	public partial class Головна_Форма
+	public
+	partial
+	class
+	Головна_Форма
 	{
 		/// <summary>
 		/// Напрямок перекладу - абетка, що ліворуч
 		/// </summary>
-		private Абетка Абетка_Ліворуч = Абетка.Кирилиця;
+		private
+		Абетка
+		Абетка_Ліворуч =
+		Абетка.Кирилиця;
 
 
 
 
-		private void Поміняти_Напрямок_Перекладу()
+		private
+		void
+		Поміняти_Напрямок_Перекладу()
 		{
 			if (Абетка_Ліворуч == Абетка.Кирилиця)
 			{
@@ -66,7 +74,9 @@ namespace Живиця_Перекладач
 
 
 
-		private void Відобразити_Напрямок_Перекладу()
+		private
+		void
+		Відобразити_Напрямок_Перекладу()
 		{
 			if (Абетка_Ліворуч == Абетка.Кирилиця)
 			{
