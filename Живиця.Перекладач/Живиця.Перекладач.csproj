@@ -40,6 +40,9 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Абетка.cs" />
+    <Compile Include="Головна_Форма\Button_Click.cs">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Include="Переклад\Діакритичні_Знаки.cs" />
     <Compile Include="Переклад\Живицю_В_Кирилицю.cs" />
     <Compile Include="Переклад\Кирилицю_В_Живицю.cs" />
