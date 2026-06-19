@@ -25,6 +25,6 @@ namespace Живиця_Перекладач
 
 		public const Char Дві_Крапки = '\u0308';
 
-		public const Char Циркумфлекс = '\u0302';
+		public const Char Гачек = '\u030C';
 	}
 }
