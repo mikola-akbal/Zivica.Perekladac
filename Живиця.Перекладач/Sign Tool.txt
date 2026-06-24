@@ -1,6 +1,6 @@
 ﻿# В Visual Studio открыть пункт меню "Вид->Терминал". Откроется PowerShell для разработчиков.
 
-cd "C:\Users\Mikola\Desktop\Projects\Zivica.Perekladac\Живиця.Перекладач\bin\Release\"
+cd "D:\Projects\Zivica.Perekladac\Живиця.Перекладач\bin\Release\"
 
 
 
