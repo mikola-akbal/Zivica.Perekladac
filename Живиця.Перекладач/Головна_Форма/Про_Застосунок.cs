@@ -15,11 +15,15 @@ namespace
 		void
 		Відобразити_Текст_Про_Застосунок()
 		{
-			var Версія = typeof(Програма).Assembly.GetName().Version;
+			var
+			Версія =
+			typeof(Програма).Assembly.GetName().Version;
 
-			var Будівельник_Строки = new StringBuilder();
+			var Будівельник_Строки =
+			new
+			StringBuilder();
 
-			Будівельник_Строки.Append($"Живиця.Перекладач {Версія.Major}.{Версія.Minor}\r\n");
+			Будівельник_Строки.Append($"Живиця.Перекладач {Версія.Major}\r\n");
 
 			Будівельник_Строки.Append($"\r\n");
 
@@ -41,7 +45,7 @@ namespace
 
 			Будівельник_Строки.Append($"E-mail: mikola.akbal@gmail.com\r\n");
 
-			Будівельник_Строки.Append($"Facebook: fb.com/acbaile\r\n");
+			Будівельник_Строки.Append($"Facebook: fb.com/mikola.akbal\r\n");
 
 			Будівельник_Строки.Append($"Телефон: Запитайте по електронній пошті ;)\r\n");
 

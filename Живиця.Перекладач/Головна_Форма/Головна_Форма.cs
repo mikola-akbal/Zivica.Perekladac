@@ -27,7 +27,7 @@ namespace
 
 			var Версія = typeof(Програма).Assembly.GetName().Version;
 
-			Text = $"Живиця.Перекладач {Версія.Major}.{Версія.Minor}\r\n";
+			Text = $"Живиця.Перекладач {Версія.Major}\r\n";
 
 
 
